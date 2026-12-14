@@ -8,10 +8,6 @@
   ],
   "validCodes": [
     {
-      "code": "SKYBLACK",
-      "expiry_date": "2027-06-21"
-    },
-    {
       "code": "EDWIN",
       "expiry_date": "2027-01-31"
     },
